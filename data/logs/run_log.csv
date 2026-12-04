@@ -49,3 +49,5 @@ run_id,run_time,source,status,raw_file,rows_in,rows_passed,rows_already_loaded,r
 20261202T162317,2026-12-02T16:23:17+11:00,Yahoo ^AXJO,success,yahoo_axjo_20261202T162317.csv,13,2,10,1,True,
 20261203T204820,2026-12-03T20:48:20+11:00,FRED VIXCLS,success,fred_vixcls_20261203T204820.json,11,1,10,0,True,
 20261203T204820,2026-12-03T20:48:21+11:00,Yahoo ^AXJO,success,yahoo_axjo_20261203T204820.csv,13,1,11,1,True,
+20261205T033840,2026-12-05T03:38:40+11:00,FRED VIXCLS,success,fred_vixcls_20261205T033840.json,11,2,9,0,True,
+20261205T033840,2026-12-05T03:38:41+11:00,Yahoo ^AXJO,success,yahoo_axjo_20261205T033840.csv,12,1,10,1,True,
