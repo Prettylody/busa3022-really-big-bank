@@ -39,3 +39,4 @@ run_id,source,record_date,raw_values,rule_failed,action_taken
 20261223T023245,Yahoo ^AXJO,2026-12-22,8890.599609375|0,non_positive_value,rejected
 20261224T022926,Yahoo ^AXJO,2026-12-23,8968.5|0,non_positive_value,rejected
 20261225T022426,Yahoo ^AXJO,2026-12-24,9026.900390625|0,non_positive_value,rejected
+20261226T022739,Yahoo ^AXJO,2026-12-24,9026.900390625|0,non_positive_value,rejected
